@@ -1,7 +1,9 @@
 #!/usr/bin/env python3
 """Write the entry text to entry.txt.
 
-Entry for make.fun's "The Funniest Excuse for Skipping a Meeting": Meeting-specific and fresh: the calendar itself is the relationship in therapy, and the 'banned group settings' clause makes skipping this meeting the therapist's own prescription.
+Entry for make.fun's "The Funniest Excuse for Skipping a Meeting": the
+calendar itself is the relationship in therapy, and the banned group
+settings make skipping this meeting the therapist's prescription.
 Deterministic: a fixed text, no network, no randomness, no clock.
 """
 import os
